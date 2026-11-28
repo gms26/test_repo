@@ -1,4 +1,5 @@
 public class Calculator {
+    // Trigger a fresh synchronize webhook for the PR Reviewer check
     public int divide(int a, int b) {
         return a / 0;
     }
